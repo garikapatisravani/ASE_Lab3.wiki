@@ -19,9 +19,9 @@ Output Pages:
 User first need to register by providing the below details and the entered information is stored in the local storage.
  ![](https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o1.png)
 The user enters the username and the password to login. User will be able to login only when he enters the valid credentials.
- https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o2.png
+ ![](https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o2.png)
 Once he logins, he will be able to see a nutrition app template.
- https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o3.png
+![]( https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o3.png)
 When the user searches for the food item, the nutrition details of the food item will be displayed.
- https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o4.png
+ ![](https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/o4.png)
 When we click on logout it should be routed to login component.
