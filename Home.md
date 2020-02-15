@@ -1,8 +1,8 @@
 Welcome to the ASE_Lab3 wiki!
-NUTRITION APPLICATION LAB REPORT: ASE LAB_2
+                        NUTRITION APPLICATION LAB REPORT: ASE LAB_2
 Lab ID: 7_2
 Student details: Sravani Garikapati , 12
-  Lavanya Gadde, 11
+                 Lavanya Gadde, 11
 Youtube link: https://www.youtube.com/watch?v=HtAifLNXdd4&feature=youtu.be
 Github link: https://github.com/garikapatisravani/ASE_Lab3
 API's used:
