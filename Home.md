@@ -2,12 +2,10 @@ Welcome to the ASE_Lab3 wiki!
 
 Implementation steps: 
 1. Created the login, register and nutrition components.
-![images/1.png](images/1.png)
-[images/1.png](images/1.png)
 ![https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/1.png](https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/1.png)
 2. We have created four route definitions in the app-routing-module.ts file.
  
-
+![](https://github.com/garikapatisravani/ASE_Lab3/blob/master/images/2.png)
 3. router outlet serves as placeholder marking the place in the template where the router is expected to show the components for that outlet.
  
 4. A user needs to login to view the nutrition page. For authentication we created the Authentication service
