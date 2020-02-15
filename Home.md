@@ -2,7 +2,7 @@ Welcome to the ASE_Lab3 wiki!
 
 Implementation steps: 
 1. Created the login, register and nutrition components.
- ![](images/1.png)
+![images/1.png](images/1.png)
 2. We have created four route definitions in the app-routing-module.ts file.
  
 
